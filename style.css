@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;  
+}
+
+header {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center; 
+    max-width: 1280px;
+    margin: 0 auto;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 10;
+    padding: 20px 0;
+
+}
+
+.logo {
+    margin-left: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+a {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+}
+
+a:hover {
+    text-decoration-color: #9b082f;    
+    color: #9b082f;
+}
+
+.occupation {
+    color: green;
+    text-transform: uppercase;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.intro {
+    display: flex;
+    gap: 32px;
+    width: 100%;
+    max-width: 1280px;
+    margin-top: 10px;
+
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 490px;
+    justify-content: center;
+    margin: 10px;
+}
+
+.portrait {
+    max-height: 630px;
+    margin-left: auto;
+    
+}
+
+.btn {
+    padding: 10px 16px;
+    align-self: flex-start;
+    font-weight: bold;
+    background-color: transparent;
+    border: solid 1px black;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: #828282;
+}
+
+.btn:first-child{
+    background-color: rgb(3, 131, 3);
+}
+
+.btn:first-child:hover {
+    background-color: rgb(1, 199, 1);
+    text-decoration: underline;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.project-1, .project-2, .project-3 {
+    display: flex;
+    border: solid 1px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 0 7px 2px;
+    max-width: 992px;
+    justify-content: space-around;
+    margin-inline: auto;
+}
+
+.box-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 32px;
+    gap: 16px;
+    max-width: 407px;
+}
+
+.project-3 .box-container {
+    order: 2;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 32px;
+    text-decoration: underline;
+    text-decoration-color: green;
+    text-underline-offset: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+h3 {
+    font-size: 24px;  
+    margin: 0;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #828282;
+    margin: 0;
+}
+
+p strong {
+    color: black;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    text-align: center;
+    padding: 32px;
+}
